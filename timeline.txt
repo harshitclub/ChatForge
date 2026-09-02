@@ -1,0 +1,18 @@
+1. Set up Node.js, Express, and TypeScript with strict configs and path aliases.
+2. Structured the project into a modular monolith (auth, chat, websocket, and shared layers).
+3. Created startup environment variable validation using Zod.
+4. Set up and started PostgreSQL 16 inside Docker with persistent data storage.
+5. Integrated Prisma 8, defined the User contract, and initialized the database schema.
+6. Created the Express app and unified HTTP server with graceful shutdown handling.
+7. Built the custom AppError class for handling operational errors with HTTP status codes.
+8. Implemented centralized errorHandler middleware in Express for uniform error responses.
+9. Defined Zod input validation schemas (auth.schema.ts) for strict registration and login payload verification.
+10. Built the JWT authentication middleware (auth.middleware.ts) and extended Express Request types with AuthUser context.
+11. Implemented the AuthService (auth.service.ts) for password hashing via Bcrypt, uniqueness checks, JWT token generation, and profile retrieval.
+12. Created the AuthController (auth.controller.ts) to handle HTTP request/response flows for signup, login, and protected /me profile endpoints.
+13. Configured AuthRoutes (auth.routes.ts) to mount public and protected endpoints under /api/auth in the Express app.
+14. Created a comprehensive Postman collection and environment with automated JavaScript test assertions.
+15. Tested and verified the complete Auth flow in Postman (registration, login, token extraction, /me profile, and 400/401 error handling).
+16. Configured Vitest test runner (vitest.config.mts) and Supertest for automated test execution.
+17. Implemented complete Unit Test suites covering Zod schemas, AuthService logic, JWT auth middleware, AppError, and centralized errorHandler.
+18. Implemented end-to-end Integration Test suites testing Express Auth routes (signup, login, /me, /health, 400 validation, 409 conflict, 401 unauthorized) against the PostgreSQL database.

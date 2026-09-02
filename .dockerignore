@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Build artifacts
+dist
+build
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+.gitignore
+.dockerignore
+
+# IDE & Editor files
+.vscode
+.idea
+
+# Documentation & Markdown
+*.md
+
+# Tests & Coverage
+coverage
+test
+tests
+__tests__
